@@ -1,1 +1,1 @@
-<a href="https://www.sina.com.cn" target="_blank">dddd</a>
+<p align="center"><a href="https://www.sina.com.cn" target="_blank">dddd</a></p>
