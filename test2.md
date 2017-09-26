@@ -2,4 +2,4 @@
 
 455
 
-[test3](/dir/test5)
+[test5](test5){:target="_blank"}
