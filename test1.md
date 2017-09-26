@@ -1,6 +1,8 @@
-<p align="center"><a href="https://www.sina.com.cn" target="_blank">dddd</a></p>
-
-
-<audio src="test.mp3" controls>
-Your browser does not support the audio element.
-</audio>
+---
+layout: post
+title: Conference on Javascript
+date: 2017-09-10 00:00:00 +0300
+description: You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. # Add post description (optional)
+img: js-1.png # Add image post (optional)
+tags: [Js, Conference] # add tag
+---
