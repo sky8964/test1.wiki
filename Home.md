@@ -6,6 +6,6 @@ Welcome to the test wiki!
 
 [GitHub](https://github.com/)
 
-![aa](http://www.yxdh.com/uploads/allimg/141027/040PUJ2-0.jpg)
+![aa](http://p6.zbjimg.com/task/2011-12/08/1301703/large4ee0cb4d34adc.gif)
 
 aasdf
