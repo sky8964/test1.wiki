@@ -7,5 +7,6 @@ Welcome to the test wiki!
 [GitHub](https://github.com/)
 
 
-
+<div class='flash'>
 aasdf
+</div>
